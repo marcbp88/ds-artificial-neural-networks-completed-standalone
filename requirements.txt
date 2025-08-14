@@ -4,7 +4,7 @@ tensorflow-docs
 jupyterlab==4.2.5
 pandas
 seaborn
-
+statsmodels
 scikit-learn
 pydot
 protobuf
