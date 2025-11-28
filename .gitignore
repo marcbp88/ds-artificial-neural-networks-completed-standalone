@@ -137,3 +137,8 @@ __MACOSX
 
 # data folder
 data/
+*.h5
+day_1/my_logs/
+day_2/saved_model/
+day_2/training_1/
+day_3/pretrained_transfer_learning/models/
